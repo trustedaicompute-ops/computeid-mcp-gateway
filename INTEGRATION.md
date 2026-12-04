@@ -23,7 +23,7 @@ We believe identity infrastructure should be precise about its guarantees.
 - Server-side audit trail: passport lifecycle events plus any agent actions you log
 - Instant revocation — verification and capability checks reflect revoked status immediately
 - DevicePassports for GPUs/servers, with admin approval workflow
-- Post-quantum dual-signing: every AgentPassport carries a live ML-DSA-65 (FIPS 204) signature alongside RSA-2048, and DevicePassports use ML-DSA-87 — both verifiable offline
+- Post-quantum dual-signing: every AgentPassport carries a live ML-DSA (FIPS 204) signature alongside RSA-2048: new AgentPassports and all DevicePassports use ML-DSA-87, AgentPassports issued earlier use ML-DSA-65 — all verifiable offline
 
 **Not provided today (roadmap):**
 
